@@ -1,0 +1,6 @@
+{
+  "name": "Tutoriel Interactif d'Ingénierie des Prompts",
+  "description": "Une application interactive et pratique pour maîtriser l'ingénierie des prompts, basée sur le cours d'Anthropic.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
